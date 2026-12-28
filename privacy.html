@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Privacy · Mo</title>
+    <style>
+      :root { color-scheme: light dark; background: #f4f0e8; color: #201d19 }
+      body { margin: 0 auto; max-width: 36rem; padding: 1.5rem; font: 1rem/1.5 system-ui, sans-serif }
+      h1, h2 { margin: 0; font: normal 2.25rem/1.2 Georgia, serif }
+      h2 { margin-top: 1.5rem; font-size: 1.5rem }
+      p { margin: .65rem 0 }
+      a { color: #34466b }
+      @media (prefers-color-scheme: dark) {
+        :root { background: #1c1f26; color: #ece6da }
+        a { color: #d7e0f6 }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy in Mo</h1>
+      <p>Mo uses counts to see where learning gets hard and where the app fails. Sharing is on by default when this service is available.</p>
+      <h2>What Mo sends</h2>
+      <p>Each visit has a random ID. A second random ID, the person ID, links your visits across devices. Mo saves it with your settings in your Telegram cloud storage when there is room. It is not made from your Telegram account. Mo uses it only after it has read your settings from the cloud, or after you turn sharing on. Earlier reports of the same visit can then be linked to it too.</p>
+      <p>Reports include your platform, browser language, the version of Mo, the version of Telegram’s Mini App interface, and whether Telegram can run Mo.</p>
+      <p>Mo counts active seconds, rounds, answers by result and grade, grade changes, how often card details, stroke drawings and sound are used, card changes and imports. It reports median answer time, study settings, first review date, days of study, streak and totals for cards and reviews.</p>
+      <p>Where it can measure them, Mo reports start and load times, cloud calls, sync and save problems, and the number of errors with their place in Mo’s code.</p>
+      <p>A report holds the totals of one visit so far. Mo sends it again as the totals grow, and the server keeps the last one.</p>
+      <h2>What stays out</h2>
+      <p>Reports never hold your name, Telegram ID, login data, card text, characters, readings, meanings, notes, file or deck names, or the text of errors. They do not say which card an answer was for.</p>
+      <p>The server sees the IP address of your connection, as every website does. Mo uses it only to limit floods and never writes it to its database or log.</p>
+      <h2>Turn off and delete</h2>
+      <p>Reports expire after 400 days.</p>
+      <p>Turn off <strong>Share usage counts</strong> in Settings. This device stops at once, no longer uses the person ID and asks the server to delete all reports linked to it. If that fails, Mo asks again when you open it on this device and it can reach the cloud and the server.</p>
+      <p>Your other devices stop when they read your choice from the Telegram cloud. Until then, a visit that already has the person ID goes on with it. A pause of less than 30 minutes belongs to the same visit. A new visit sends at most one report before it has read your choice, without the person ID.</p>
+      <p>The server keeps a one-way mark of a deleted ID for about 30 days. In that time a late report cannot bring it back.</p>
+      <p>A visit that never got a person ID cannot be found and deleted for you, so it stays until it expires. Turning sharing on again makes a new ID.</p>
+      <p>Contact <a href="https://t.me/moshuobot">@moshuobot</a>.</p>
+    </main>
+  </body>
+</html>
